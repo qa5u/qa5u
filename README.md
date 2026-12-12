@@ -6,16 +6,8 @@
 
 <h1 align="center"></h1>
 
-<p align="center">
-  currently building
-  <a href="https://haname.cc"><img src="haname.png" height="16" align="absmiddle" alt="" /></a>
-  <a href="https://haname.cc">haname</a>
-</p>
-
-<h1 align="center"></h1>
-
-<br>
+<h2 align="center"><sub>currently building <a href="https://haname.cc"><img src="haname.png" height="16" align="absmiddle" alt="" /></a> <a href="https://haname.cc">haname</a></sub></h2>
 
 <p align="center">
-  <img src="stack.svg" width="272" alt="JavaScript, Debian, Windows, TypeScript, Postman, FastAPI, Bash, Node.js, Python, Photoshop, Next.js, React, Tailwind, Cloudflare, n8n" />
+  <img src="stack.svg" width="272" alt="JavaScript, Arch Linux, Windows, TypeScript, Postman, FastAPI, Bash, Node.js, Python, Photoshop, Next.js, React, Tailwind, Cloudflare, n8n" />
 </p>
