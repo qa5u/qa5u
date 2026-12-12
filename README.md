@@ -12,10 +12,10 @@
   <a href="https://haname.cc">haname</a>
 </p>
 
-<h1 align="center"></h1>
+<p align="center"><img src="line.svg" width="100%" height="1" align="top" alt="" /></p>
 
 <br>
 
 <p align="center">
-  <img src="stack.svg" width="272" alt="JavaScript, Debian, Windows, TypeScript, Postman, FastAPI, Bash, Node.js, Python, Photoshop, Next.js, React, Tailwind, Cloudflare, n8n" />
+  <img src="stack.svg" width="272" alt="JavaScript, Arch Linux, Windows, TypeScript, Postman, FastAPI, Bash, Node.js, Python, Photoshop, Next.js, React, Tailwind, Cloudflare, n8n" />
 </p>
